@@ -1,6 +1,8 @@
 # HPC'ye ilk adım: çiçek sınıflandırma
 
-![Yağmur damlalı pembe güller](gorseller/kapak.jpg)
+**Türkçe** · [English](README.en.md) · [Deutsch](README.de.md)
+
+![Kodun gönderilmesinden gülün tanınmasına kadar dört adım](gorseller/kapak-tr.gif)
 
 Süper bilgisayarı (HPC) ilk kez kullananlar için, VPN kurulumundan kendi fotoğrafınızı modele sormaya kadar adım adım bir rehber. Model beş çiçeği tanıyor: papatya, karahindiba, gül, ayçiçeği ve lale.
 
@@ -29,6 +31,12 @@ Süper bilgisayarı (HPC) ilk kez kullananlar için, VPN kurulumundan kendi foto
 | `tahmin.py`, `tahmin.slurm` | Kendi fotoğraflarınızı modele sorar |
 
 Üç `.slurm` dosyasında da `KULLANICI_ADINIZ` yazan yere kendi TRUBA kullanıcı adınızı yazın.
+
+Dosyaları indirmek için bu sayfada **Code → Download ZIP** deyin veya şunu çalıştırın:
+
+```
+git clone https://github.com/SevdanurGENC/hpc-first-step.git
+```
 
 ## 1. VPN'e bağlanın
 
@@ -154,3 +162,9 @@ Denemede indirme sorununu çözdü, her bağlantıda gerekmez. Satırı silince 
 ## Kendi verinizle deneyin
 
 Her sınıf için bir klasör açın, `egitim.py` içindeki iki `flower_photos` yazısını kendi klasörünüzün adıyla değiştirin. `tahmin.py` içindeki `SINIFLAR` listesini de klasör adlarının alfabetik sırasına göre güncelleyin.
+
+## Lisans
+
+Kod [MIT lisansı](LICENSE) ile paylaşılır. Çiçek veri setinin ve ResNet18 modelinin kendi lisansları vardır.
+
+Hazırlayan: [Sevdanur Genç](https://www.sevdanurgenc.com)
